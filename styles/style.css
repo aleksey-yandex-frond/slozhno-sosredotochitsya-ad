@@ -276,12 +276,7 @@
 
   .content__section_why,
   .content__section_advice {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .content__section_why .content__articles,
-  .content__section_advice .content__articles {
-    grid-column: 2 / 4;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   }
 
   .content__section_reasons .content__section-title {
@@ -342,6 +337,16 @@
 
   .header__theme-menu-list {
     flex-direction: row;
+  }
+
+  .content__section_why,
+  .content__section_advice {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .content__section_why .content__articles,
+  .content__section_advice .content__articles {
+    grid-column: 2 / 4;
   }
 
   .content__section_reasons .content__articles {
